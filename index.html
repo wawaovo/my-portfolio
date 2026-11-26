@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="張柏宇的個人網站｜國防大學理工學院資訊工程學系。喜歡玩遊戲，目標是碩士畢業。">
+  <meta name="theme-color" content="#11151d">
+  <title>張柏宇｜個人網站</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="張柏宇，回到首頁"><span class="brand-mark">B</span> 張柏宇<span class="brand-dot">.</span></a>
+      <button class="menu-button" type="button" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="nav-links">選單 <span aria-hidden="true">＋</span></button>
+      <nav id="nav-links" class="nav-links" aria-label="主要導覽">
+        <a href="#about">關於我</a>
+        <a href="#interests">興趣與目標</a>
+        <a href="#contact">聯絡我 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> 歡迎來到我的個人網站</p>
+        <h1>嗨，我是<br><span>張柏宇</span><span class="title-dot">.</span></h1>
+        <p class="hero-tagline">我是一位碩二生<span class="accent">，</span>喜歡打球。</p>
+        <p class="hero-description">目前就讀國防大學理工學院資訊工程學系。<br>現階段的目標很明確：碩士畢業。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#about">認識我 <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#contact">與我聯絡 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="card-topline"><span>PLAYER PROFILE</span><span class="profile-number">01 / 張柏宇</span></div>
+        <div class="portrait">
+          <div class="portrait-grid" aria-hidden="true"></div>
+          <!-- 照片放在 images 資料夾。若使用 PNG，請把下方副檔名改成 .png。 -->
+          <img class="profile-image" src="./images/profile.jpg" alt="張柏宇的個人照片" width="640" height="720" hidden>
+          <div class="portrait-fallback"><span class="avatar" aria-hidden="true">柏宇</span><span class="photo-note">我的照片位置</span></div>
+          <span class="portrait-label">HELLO, WORLD.</span>
+        </div>
+        <div class="profile-footer"><span><span class="status-dot"></span> 我的個人檔案</span><span>資訊工程學系</span></div>
+      </div>
+      <div class="hero-bottom"><span>關於我、我的興趣，以及下一個目標。</span><a href="#about" aria-label="向下瀏覽關於我">繼續往下 <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>關於我</h2></div>
+      <div class="about-grid">
+        <article class="panel about-intro">
+          <span class="small-label">一點自我介紹</span>
+          <h3>我是張柏宇，<br>也是一個喜歡遊戲的宅男。</h3>
+          <p>目前就讀國防大學理工學院資訊工程學系。平常的興趣是玩遊戲，現在希望完成碩士學業，順利畢業。</p>
+        </article>
+        <article class="panel education">
+          <span class="small-label">目前就讀</span>
+          <div><span class="education-icon" aria-hidden="true">⌘</span><h3>國防大學理工學院</h3><p>資訊工程學系</p></div>
+          <span class="card-caption">把下一個目標，放在眼前。</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="interests" class="section container">
+      <div class="section-heading"><p class="eyebrow">02 / INTEREST & GOAL</p><h2>興趣與目標</h2><p>休閒時間玩遊戲，現階段朝畢業前進。</p></div>
+      <div class="interest-grid">
+        <article class="panel interest-card">
+          <span class="card-index">01</span>
+          <svg class="line-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 20h20c8 0 11 7 13 18l1 6c1 7-6 10-10 5l-7-8H25l-7 8c-4 5-11 2-10-5l1-6c2-11 5-18 13-18Z"/><path d="M22 27v12m-6-6h12"/><circle cx="43" cy="29" r="1.5"/><circle cx="48" cy="35" r="1.5"/></svg>
+          <span class="small-label">我的興趣</span><h3>玩遊戲</h3><p>遊戲是我平常最喜歡的休閒活動。</p><span class="tag">GAMING</span>
+        </article>
+        <article class="panel interest-card goal-card">
+          <span class="card-index">02</span>
+          <svg class="line-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m8 24 24-12 24 12-24 12L8 24Z"/><path d="M18 30v15c8 8 20 8 28 0V30M56 25v19"/><circle cx="56" cy="47" r="2"/></svg>
+          <span class="small-label">目前的學習目標</span><h3>碩士畢業</h3><p>完成碩士學業，是我現階段想達成的目標。</p><span class="tag">NEXT LEVEL</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container contact-section">
+      <div class="section-heading"><p class="eyebrow">03 / CONTACT</p><h2>聯絡我<span class="accent"> ↗</span></h2><p>你可以透過以下方式找到我。</p></div>
+      <div class="contact-grid">
+        <article class="panel contact-card">
+          <span class="contact-symbol" aria-hidden="true">@</span><h3>Email</h3>
+          <a class="contact-value" href="mailto:maxim04220211@gmail.com">maxim04220211@gmail.com</a>
+          <a class="contact-action" href="mailto:maxim04220211@gmail.com">寄送郵件 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="panel contact-card">
+          <span class="contact-symbol" aria-hidden="true">L</span><h3>LINE</h3>
+          <p class="contact-value">maxim0211</p>
+          <button class="contact-action copy-button" type="button" data-copy="maxim0211" data-service="LINE">複製 LINE ID <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="panel contact-card">
+          <span class="contact-symbol" aria-hidden="true">D</span><h3>Discord</h3>
+          <p class="contact-value">wawaovo</p>
+          <button class="contact-action copy-button" type="button" data-copy="wawaovo" data-service="Discord">複製 Discord 帳號 <span aria-hidden="true">↗</span></button>
+        </article>
+      </div>
+      <p class="contact-help">複製帳號後，可到 LINE 或 Discord 搜尋並新增好友。</p>
+    </section>
+  </main>
+  <footer class="site-footer container"><span>© <span id="year">2026</span> 張柏宇</span><a href="#home">回到頂端 ↑</a><span>我的個人網站</span></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
+
